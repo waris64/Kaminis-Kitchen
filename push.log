@@ -1,0 +1,8 @@
+remote: warning: File .next/dev/cache/turbopack/52faae3d/00000108.sst is 57.95 MB; this is larger than GitHub's recommended maximum file size of 50.00 MB        
+remote: error: Trace: e211932460848e1fb443743ed3dfc11e2b343739d05c258b7030e0983d50da1a        
+remote: error: See https://gh.io/lfs for more information.        
+remote: error: File node_modules/@next/swc-win32-x64-msvc/next-swc.win32-x64-msvc.node is 130.37 MB; this exceeds GitHub's file size limit of 100.00 MB        
+remote: error: GH001: Large files detected. You may want to try Git Large File Storage - https://git-lfs.github.com.        
+To https://github.com/waris64/Le-Bardo-Restaurant-Website.git
+ ! [remote rejected] main -> main (pre-receive hook declined)
+error: failed to push some refs to 'https://github.com/waris64/Le-Bardo-Restaurant-Website.git'
